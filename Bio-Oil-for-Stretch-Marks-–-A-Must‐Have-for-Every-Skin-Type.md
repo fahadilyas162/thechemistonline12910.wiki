@@ -1,0 +1,1 @@
+Whether you're preventing or reducing stretch marks, [bio oil for stretch marks](https://thechemistonline.co.uk/products/bio-oil-skincare-oil-200ml-enhances-scars-stretch-marks-and-skin-tone) provides the hydration and nourishment your skin needs.
